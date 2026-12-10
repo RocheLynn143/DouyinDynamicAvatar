@@ -1,0 +1,20 @@
+[package]
+name = "douyin-dynamic-avatar"
+version = "0.2.0"
+description = "Animated avatar media preparation and compatibility research tool"
+authors = ["Douyin Dynamic Avatar contributors"]
+edition = "2021"
+
+[lib]
+name = "douyin_dynamic_avatar_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+base64 = "0.22"
